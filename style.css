@@ -1,0 +1,59 @@
+boby {
+    display: flex; /* Usa o Flexbox */ 
+    justify-content: center; /* Centraliza na horizontal */
+    align-items: center; /*Centraliza na vertical */
+    height: 100vh; /* Ocupa toda a altura da tela */
+    background-color: #000; /* Cor de fundo */
+    margin: 0; /* */
+    width: 100%;
+}
+
+.calculator {
+    background-color: #555368; /* Cor da calculadora */
+    padding: 20px; /* Espaço interno */
+    border-radius:20px; /* Bordas arredondadas */
+    box-shadow: 0 0 10px rgb(0, 0, 0, 0.5);   /* Adiciona uma sombra ao redor da calculadora */
+    text-align: center;
+    width: 320px;
+    margin: auto;
+}
+
+.display {
+    background-color: #222;
+    color: #fff;
+    font-size: 20px; /* Tamanho dos números */
+    padding: 10px; /* Define o espaço interno do botão */
+    border-radius: 10px; /* Deixa os botões redondos */
+    margin-bottom: 20px; /* Espaço abaixo */
+    min-height: 50px;  /* Define uma altura mínima para o visor */  
+    text-align: right; /* Alinha números á direita */
+}
+
+.bottons {
+    display: grid; /* Organizar os botões em grade */
+    grid-template-columns: repeat(4,1fr); /* Cria 4 colunas de 70px */
+    gap: 10px; /* Espaço entre os botões */
+}
+
+.button {
+    border: none;  /* Remove a borda padrão */
+    border-radius: 50%;   /* Deixa os botões redondos */
+    padding: 20px; /* Define o espaço interno do botão */
+    font-size: 1.5rem;
+    cursor: pointer; /* Mostrar a mãozinha ao passar o mouse */
+}
+
+.button.dark-gray {
+    background-color: #333;
+    color: #fff;
+}
+
+.button.orange {
+    background-color: #f39c12;
+    color: #fff;
+}
+
+.button.light-gray {
+    background-color: #d3d3d3;
+    color: #000;
+}
